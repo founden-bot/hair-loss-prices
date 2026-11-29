@@ -21,6 +21,8 @@ tags:
 - hims
 - keeps
 - ro
+- refill
+- subscription
 - hair-transplant
 - fue
 - turkey
@@ -33,6 +35,10 @@ configs:
   data_files:
   - split: train
     path: hair-transplant-prices.csv
+- config_name: plan_costs
+  data_files:
+  - split: train
+    path: hair-loss-plan-costs.csv
 ---
 
 # US hair loss treatment prices online
@@ -69,6 +75,10 @@ Every row is the provider's own price in its own words, read on the provider's o
 
 An empty cell means the provider's page does not state that fact. Nothing is estimated to fill it.
 
+## Plan costs: the first charge, each refill and a year (config `plan_costs`)
+
+`hair-loss-plan-costs.csv` answers what a plan costs after the first order, one row per plan a provider sells: `first_charge_usd`, `refill_charge_usd` and `refill_every` (a subscription bills again, sometimes before the supply runs out), and `total_usd` for `total_period` (12 months of supply, or 360 days where a provider counts days: the first charge plus the whole refills needed). A total is left empty where the provider does not state a charge it needs; a charge worked out from a published monthly rate is marked `estimated` in `first_charge_basis`, `refill_basis` and `total_basis`. `provider_words` is the provider's own wording, `plan_covers` what the price covers and leaves out, `checked_on` the day it was read and `source_url` the page. For example Hims bills $78 every 3 months ($312 over 12 months) beside a one-time 12-month order of $264, and HealthRX bills $67 every 3 months ($268 over 12 months) beside a 12-month order of $240 (read 28 Nov 2026). The same rows answer live through the MCP tool `find_hair_loss_plan_costs` and `https://hairlosscompare.com/api/v1/plan-costs?medication=finasteride`, and are compared plan by plan at [hairlosscompare.com/data#plan-costs](https://hairlosscompare.com/data#plan-costs).
+
 ## Hair transplant prices (config `hair_transplants`)
 
 `hair-transplant-prices.csv` holds what US, UK and Turkey hair transplant clinics publish on their own pages (FUE, FUT and DHI, per graft or per package), one row per price: the clinic's own words (`clinic_words`), the amount in its currency and in dollars at the European Central Bank's euro reference rates, the grafts a package covers, what the clinic says its price includes, the day it was read and its page. Where the clinic's own prices say so, `session_2347_grafts_usd_low` and `_high` give what a session of 2,347 grafts costs there, the average first session ISHRS members reported for 2024 (ISHRS 2025 Practice Census). Every clinic with its prices in context: [hairlosscompare.com/hair-transplants](https://hairlosscompare.com/hair-transplants).
@@ -77,7 +87,7 @@ An empty cell means the provider's page does not state that fact. Nothing is est
 
 The same prices answer live, with no key:
 
-- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_transplant_prices`.
+- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_hair_transplant_prices`.
 - Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, described at `https://hairlosscompare.com/openapi.json`.
 
 ## Licence and citation
