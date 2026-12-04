@@ -89,6 +89,7 @@ The same prices answer live, with no key:
 
 - MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_hair_transplant_prices`.
 - Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, described at `https://hairlosscompare.com/openapi.json`.
+- Companion comparison guides: [HSA and FSA eligibility for hair-loss clinics, blood tests and laser caps](https://hairlosscompare.com/prices/hsa-fsa), [hair-loss blood tests compared](https://hairlosscompare.com/blood-tests), [hair-loss promo codes and first-order offers](https://hairlosscompare.com/prices/deals), [women's hair-loss treatments and prices](https://hairlosscompare.com/prices/for-women), [FDA-cleared laser caps and devices](https://hairlosscompare.com/devices), and [provider billing and refills compared](https://hairlosscompare.com/providers/billing).
 
 ## Licence and citation
 
