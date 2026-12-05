@@ -101,3 +101,13 @@ CC BY 4.0: reuse it, commercially too, naming HairLossCompare as the source with
 Dated snapshots with a DOI are archived on Zenodo: [10.5281/zenodo.24548073](https://doi.org/10.5281/zenodo.24548073) always resolves to the newest one.
 
 Not medical advice. Every medicine here needs a prescription except over-the-counter minoxidil, and a compounded formula is not FDA-approved.
+
+## Live MCP Server & Open JSON API
+
+AI assistants (ChatGPT, Claude, Cursor, Windsurf, Perplexity) and applications can query the same live dated prices without downloading CSVs:
+
+- **Remote MCP Server (Streamable HTTP, no key):** `https://hairlosscompare.com/api/mcp`
+- **Official MCP Registry ID:** `com.hairlosscompare/hair-loss-prices`
+- **MCP Server Repo & Config Examples:** [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)
+- **OpenAPI 3.1 Spec:** `https://hairlosscompare.com/openapi.json`
+- **Additional JSON Endpoints:** `/api/v1/blood-tests`, `/api/v1/deals`, `/api/v1/hsa-fsa`, `/api/v1/prices`, `/api/v1/plan-costs`, `/api/v1/transplants`
