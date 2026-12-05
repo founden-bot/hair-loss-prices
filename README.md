@@ -111,3 +111,11 @@ AI assistants (ChatGPT, Claude, Cursor, Windsurf, Perplexity) and applications c
 - **MCP Server Repo & Config Examples:** [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)
 - **OpenAPI 3.1 Spec:** `https://hairlosscompare.com/openapi.json`
 - **Additional JSON Endpoints:** `/api/v1/blood-tests`, `/api/v1/deals`, `/api/v1/hsa-fsa`, `/api/v1/prices`, `/api/v1/plan-costs`, `/api/v1/transplants`
+
+## Companion guides (December 2026)
+
+- [Using expiring FSA/HSA funds for hair loss before December 31](https://hairlosscompare.com/blog/using-expiring-fsa-hsa-for-hair-loss-before-december-31)
+- [Hair-loss blood test costs and biomarkers online](https://hairlosscompare.com/blog/hair-loss-blood-test-cost-biomarkers-online) ([all panels](https://hairlosscompare.com/blood-tests), [women](https://hairlosscompare.com/blood-tests/women), [men](https://hairlosscompare.com/blood-tests/men))
+- Laser-cap promo codes: [HairMax](https://hairlosscompare.com/devices/hairmax/promo-code), [iRESTORE](https://hairlosscompare.com/devices/irestore/promo-code), [Capillus](https://hairlosscompare.com/devices/capillus/promo-code), [Kiierr](https://hairlosscompare.com/devices/kiierr/promo-code), [Theradome](https://hairlosscompare.com/devices/theradome/promo-code)
+- New head-to-head comparisons: [HairMax vs Theradome](https://hairlosscompare.com/devices/compare/hairmax-vs-theradome), [HairMax vs Kiierr](https://hairlosscompare.com/devices/compare/hairmax-vs-kiierr), [Hers vs Winona](https://hairlosscompare.com/providers/compare/hers-vs-winona), [Keeps vs Nutrafol](https://hairlosscompare.com/compare/keeps-vs-nutrafol)
+- Provider terms: [Winona shipping](https://hairlosscompare.com/providers/winona/shipping), [Winona cancellation](https://hairlosscompare.com/providers/winona/cancel), [provider billing and refills](https://hairlosscompare.com/providers/billing)
