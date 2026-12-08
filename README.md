@@ -90,7 +90,7 @@ The same prices answer live, with no key:
 - Interactive live price browser (Hugging Face Space): [huggingface.co/spaces/hairlosscompare/us-hair-loss-prices](https://huggingface.co/spaces/hairlosscompare/us-hair-loss-prices)
 - MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`.
 - Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, described at `https://hairlosscompare.com/openapi.json`.
-- Companion comparison guides: [HSA and FSA eligibility for hair-loss clinics, blood tests and laser caps](https://hairlosscompare.com/prices/hsa-fsa), [hair-loss blood tests compared](https://hairlosscompare.com/blood-tests), [women's hair-loss blood tests](https://hairlosscompare.com/blood-tests/women), [men's hair-loss blood tests](https://hairlosscompare.com/blood-tests/men), [hair-loss promo codes and first-order offers](https://hairlosscompare.com/prices/deals), [HairMax promo codes](https://hairlosscompare.com/devices/hairmax/promo-code), [women's hair-loss treatments and prices](https://hairlosscompare.com/prices/for-women), [FDA-cleared laser caps and devices](https://hairlosscompare.com/devices), and [provider billing and refills compared](https://hairlosscompare.com/providers/billing).
+- Companion comparison guides: [2027 HSA and FSA limits and hair-loss clinic eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027), [HSA and FSA eligibility for hair-loss clinics, blood tests and laser caps](https://hairlosscompare.com/prices/hsa-fsa), [finasteride vs dutasteride monthly and annual cost](https://hairlosscompare.com/cost/finasteride-vs-dutasteride), [cheapest oral minoxidil online](https://hairlosscompare.com/cheapest/oral-minoxidil), [where to buy oral minoxidil online](https://hairlosscompare.com/where-to-buy/oral-minoxidil), [compounded topical finasteride and minoxidil cost](https://hairlosscompare.com/cost/topical-finasteride-and-minoxidil), [women's hair-loss treatment cost](https://hairlosscompare.com/cost/womens-hair-loss-treatment), [women's hair-loss treatments and prices](https://hairlosscompare.com/prices/for-women), [head-to-head hair-loss clinic comparisons](https://hairlosscompare.com/providers/compare), [HealthRX vs Hims](https://hairlosscompare.com/providers/compare/healthrx-vs-hims), [hair-loss blood tests compared](https://hairlosscompare.com/blood-tests), [hair-loss promo codes and first-order offers](https://hairlosscompare.com/prices/deals), [FDA-cleared laser caps and devices](https://hairlosscompare.com/devices), and [provider billing and refills compared](https://hairlosscompare.com/providers/billing).
 
 ## Licence and citation
 
@@ -101,21 +101,3 @@ CC BY 4.0: reuse it, commercially too, naming HairLossCompare as the source with
 Dated snapshots with a DOI are archived on Zenodo: [10.5281/zenodo.24548073](https://doi.org/10.5281/zenodo.24548073) always resolves to the newest one.
 
 Not medical advice. Every medicine here needs a prescription except over-the-counter minoxidil, and a compounded formula is not FDA-approved.
-
-## Live MCP Server & Open JSON API
-
-AI assistants (ChatGPT, Claude, Cursor, Windsurf, Perplexity) and applications can query the same live dated prices without downloading CSVs:
-
-- **Remote MCP Server (Streamable HTTP, no key):** `https://hairlosscompare.com/api/mcp`
-- **Official MCP Registry ID:** `com.hairlosscompare/hair-loss-prices`
-- **MCP Server Repo & Config Examples:** [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)
-- **OpenAPI 3.1 Spec:** `https://hairlosscompare.com/openapi.json`
-- **Additional JSON Endpoints:** `/api/v1/blood-tests`, `/api/v1/deals`, `/api/v1/hsa-fsa`, `/api/v1/prices`, `/api/v1/plan-costs`, `/api/v1/transplants`
-
-## Companion guides (December 2026)
-
-- [Using expiring FSA/HSA funds for hair loss before December 31](https://hairlosscompare.com/blog/using-expiring-fsa-hsa-for-hair-loss-before-december-31)
-- [Hair-loss blood test costs and biomarkers online](https://hairlosscompare.com/blog/hair-loss-blood-test-cost-biomarkers-online) ([all panels](https://hairlosscompare.com/blood-tests), [women](https://hairlosscompare.com/blood-tests/women), [men](https://hairlosscompare.com/blood-tests/men))
-- Laser-cap promo codes: [HairMax](https://hairlosscompare.com/devices/hairmax/promo-code), [iRESTORE](https://hairlosscompare.com/devices/irestore/promo-code), [Capillus](https://hairlosscompare.com/devices/capillus/promo-code), [Kiierr](https://hairlosscompare.com/devices/kiierr/promo-code), [Theradome](https://hairlosscompare.com/devices/theradome/promo-code)
-- New head-to-head comparisons: [HairMax vs Theradome](https://hairlosscompare.com/devices/compare/hairmax-vs-theradome), [HairMax vs Kiierr](https://hairlosscompare.com/devices/compare/hairmax-vs-kiierr), [Hers vs Winona](https://hairlosscompare.com/providers/compare/hers-vs-winona), [Keeps vs Nutrafol](https://hairlosscompare.com/compare/keeps-vs-nutrafol)
-- Provider terms: [Winona shipping](https://hairlosscompare.com/providers/winona/shipping), [Winona cancellation](https://hairlosscompare.com/providers/winona/cancel), [provider billing and refills](https://hairlosscompare.com/providers/billing)
