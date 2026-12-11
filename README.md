@@ -93,20 +93,19 @@ An empty cell means the provider's page does not state that fact. Nothing is est
 
 ## 2027 annual costs and hair-loss blood tests (configs `annual_costs_2027` and `blood_tests`)
 
-- `2027-annual-costs.csv` compiles verified 2027 12-month cash totals across US online hair-loss prescriptions (finasteride, oral and topical minoxidil, finasteride + minoxidil combos, dutasteride, women's formulas), diagnostic blood tests, and FDA-cleared laser caps, with state coverage rules and HSA/FSA eligibility. Interactive state filter: [hairlosscompare.com/cost-matcher](https://hairlosscompare.com/cost-matcher).
+- `2027-annual-costs.csv` compiles verified 2027 12-month cash totals across US online hair-loss prescriptions (finasteride, oral and topical minoxidil, finasteride + minoxidil combos, dutasteride, women's formulas), diagnostic blood tests, and FDA-cleared laser caps, with state coverage rules and HSA/FSA eligibility. Live price board: [hairlosscompare.com/prices](https://hairlosscompare.com/prices).
 - `hair-loss-blood-tests.csv` lists verified cash prices, biomarkers (ferritin, iron + TIBC, thyroid TSH/T4/TPO, zinc, vitamin D, hormones), collection methods, and HSA/FSA acceptance for online blood panels starting at $29.
 
 ## Read it live
 
 The same prices answer live, with no key:
 
-- Interactive 12-month cost & state eligibility matcher: [hairlosscompare.com/cost-matcher](https://hairlosscompare.com/cost-matcher)
+- Live price comparison board & AI search: [hairlosscompare.com](https://hairlosscompare.com)
 - Full LLM benchmark reference (`/llms-full.txt`): [hairlosscompare.com/llms-full.txt](https://hairlosscompare.com/llms-full.txt)
 - Interactive live price browser (Hugging Face Space): [huggingface.co/spaces/hairlosscompare/us-hair-loss-prices](https://huggingface.co/spaces/hairlosscompare/us-hair-loss-prices)
 - MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_state_hair_loss_options`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`.
 - Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, described at `https://hairlosscompare.com/openapi.json`.
-- Interactive 2027 calculators: [Finasteride & Minoxidil 12-Month and 3-Year Annual Cost Calculator](https://hairlosscompare.com/calculators/finasteride-minoxidil-annual-cost) and [Norwood & Ludwig Stage Treatment Matcher](https://hairlosscompare.com/calculators/norwood-treatment-matcher).
-- Companion 2027 guides & benchmarks: [all 50 US states & DC telehealth cost guides](https://hairlosscompare.com/states), [switching hair-loss clinics (12 brand-switcher guides)](https://hairlosscompare.com/switch), [28 verified 2027 treatment, dosage & blood-test cost guides](https://hairlosscompare.com/guides), [2027 annual cost benchmark report](https://hairlosscompare.com/blog/2027-hair-loss-treatment-annual-cost-benchmark), [2027 Norwood & Ludwig budget guide](https://hairlosscompare.com/blog/2027-norwood-ludwig-hair-loss-telehealth-budget-guide), [Open dataset & public MCP server guide](https://hairlosscompare.com/blog/open-hair-loss-pricing-dataset-mcp-server-guide-2027), [2027 HSA and FSA limits and hair-loss clinic eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027), [hair-loss blood tests compared](https://hairlosscompare.com/blood-tests), and [provider billing and refills compared](https://hairlosscompare.com/providers/billing).
+- Companion 2027 comparisons: [every provider's billing and refills compared](https://hairlosscompare.com/providers/billing), [2027 HSA and FSA limits and hair-loss clinic eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027), [finasteride vs dutasteride monthly and annual cost](https://hairlosscompare.com/cost/finasteride-vs-dutasteride), [cheapest oral minoxidil online](https://hairlosscompare.com/cheapest/oral-minoxidil), [women's hair-loss treatments and prices](https://hairlosscompare.com/prices/for-women), [hair-loss blood tests compared](https://hairlosscompare.com/blood-tests), [Nutrafol vs prescription oral minoxidil & finasteride cost](https://hairlosscompare.com/blog/nutrafol-vs-prescription-oral-minoxidil-finasteride-cost-2027), and [Hims vs Keeps vs Ro vs Happy Head real 12-month cost](https://hairlosscompare.com/blog/hims-vs-keeps-vs-ro-vs-happy-head-2027-real-12-month-cost).
 
 ## Licence and citation
 
