@@ -26,6 +26,10 @@ tags:
 - hair-transplant
 - fue
 - turkey
+- laser-cap
+- lllt
+- red-light-therapy
+- fda-510k
 configs:
 - config_name: default
   data_files:
@@ -51,6 +55,10 @@ configs:
   data_files:
   - split: train
     path: uk-hair-loss-telehealth-prices-2027.csv
+- config_name: laser_devices
+  data_files:
+  - split: train
+    path: hair-loss-devices.csv
 ---
 
 # US hair loss treatment prices online
@@ -108,8 +116,9 @@ The same prices answer live, with no key:
 - Live price comparison board & AI search: [hairlosscompare.com](https://hairlosscompare.com)
 - Full LLM benchmark reference (`/llms-full.txt`): [hairlosscompare.com/llms-full.txt](https://hairlosscompare.com/llms-full.txt)
 - Interactive live price browser (Hugging Face Space): [huggingface.co/spaces/hairlosscompare/us-hair-loss-prices](https://huggingface.co/spaces/hairlosscompare/us-hair-loss-prices)
-- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_state_hair_loss_options`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`.
-- Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, described at `https://hairlosscompare.com/openapi.json`.
+- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), tools `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `find_state_hair_loss_options`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_devices`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`.
+- Web API: `https://hairlosscompare.com/api/v1/prices?medication=finasteride` and `https://hairlosscompare.com/api/v1/devices`, described at `https://hairlosscompare.com/openapi.json`.
+- At-home laser caps & FDA 510(k) device clearances (config `laser_devices`, `hair-loss-devices.csv`): 31 devices across 9 makers (Kiierr, iRESTORE, Capillus, HairMax, Theradome, illumiflow, Luxuel, Folliq, Advanced Trichology) with diode counts, wavelengths, FDA 510(k) numbers, guarantees and HSA/FSA wording — live comparison at [hairlosscompare.com/devices](https://hairlosscompare.com/devices) and FDA evidence pages ([does Kiierr work](https://hairlosscompare.com/does-kiierr-work), [does iRESTORE work](https://hairlosscompare.com/does-irestore-work), [does Capillus work](https://hairlosscompare.com/does-capillus-work), [does HairMax work](https://hairlosscompare.com/does-hairmax-work), [does Theradome work](https://hairlosscompare.com/does-theradome-work), [does illumiflow work](https://hairlosscompare.com/does-illumiflow-work)).
 - Companion 2027 comparisons & buyer decision guides: [best online hair loss treatment services compared](https://hairlosscompare.com/best-online-hair-loss-treatment), [UK online hair-loss clinics compared (GBP)](https://hairlosscompare.com/uk), [cheapest finasteride online UK](https://hairlosscompare.com/uk/finasteride-price), [Manual vs Numan (UK)](https://hairlosscompare.com/uk/manual-vs-numan), [Manual vs Sons (UK)](https://hairlosscompare.com/uk/manual-vs-sons), [Boots vs LloydsPharmacy vs Oxford Online Pharmacy (UK)](https://hairlosscompare.com/uk/boots-vs-lloyds-vs-oxford-online-pharmacy), [online dermatologist visit costs for hair loss (7 services)](https://hairlosscompare.com/online-dermatologist-hair-loss), [every provider's billing and refills compared](https://hairlosscompare.com/providers/billing), [90-day hair-loss refill costs: first order vs renewals (2027)](https://hairlosscompare.com/blog/90-day-hair-loss-refill-cost-first-order-vs-renewal-prices-2027), [best online oral minoxidil clinics shortlist (2027)](https://hairlosscompare.com/blog/best-online-oral-minoxidil-clinics-2027-cost-refill-shortlist), [best online dutasteride clinics shortlist (2027)](https://hairlosscompare.com/blog/best-online-dutasteride-clinics-2027-cost-refill-shortlist), [best FDA-cleared laser caps shortlist (2027)](https://hairlosscompare.com/blog/best-fda-cleared-laser-caps-hair-growth-2027-cost-shortlist), [best hair-loss blood test panels shortlist (2027)](https://hairlosscompare.com/blog/best-hair-loss-blood-test-panels-2027-walk-in-lab-private-md-labs-vitals-vault), [hair-loss telehealth & laser-cap promo codes (Jan 2027)](https://hairlosscompare.com/blog/hair-loss-telehealth-promo-codes-january-2027-real-discounts), [cheapest online finasteride prescription (2027)](https://hairlosscompare.com/blog/cheapest-online-finasteride-prescription-2027-cost-comparison), [oral vs topical minoxidil (2027)](https://hairlosscompare.com/blog/oral-vs-topical-minoxidil-2027-cost-efficacy-prescription-guide), [dutasteride vs finasteride (2027)](https://hairlosscompare.com/blog/dutasteride-vs-finasteride-2027-cost-online-prescription-guide), [dutasteride vs spironolactone for female hair loss (2027)](https://hairlosscompare.com/blog/dutasteride-vs-spironolactone-female-hair-loss-2027-guide), [Keeps vs Locklab vs Hims (2027)](https://hairlosscompare.com/blog/keeps-vs-locklab-vs-hims-2027-chew-pill-subscription-cost), [Ozempic, Wegovy, Mounjaro & Zepbound hair loss (2027)](https://hairlosscompare.com/blog/glp-1-ozempic-wegovy-mounjaro-hair-loss-treatment-cost-2027), [biotin, saw palmetto & pumpkin seed oil vs prescription hair-loss treatment (2027)](https://hairlosscompare.com/blog/biotin-saw-palmetto-pumpkin-seed-oil-vs-rx-hair-loss-2027), [finasteride + minoxidil combos: sprays vs chews vs pills (2027)](https://hairlosscompare.com/blog/finasteride-minoxidil-combo-sprays-vs-chews-vs-pills-2027), [how to switch or cancel a hair-loss subscription (2027)](https://hairlosscompare.com/blog/how-to-switch-or-cancel-hair-loss-subscriptions-save-money-2027), and [hair transplant (Turkey vs US) vs telehealth meds 5-year cost (2027)](https://hairlosscompare.com/blog/hair-transplant-turkey-vs-us-vs-telehealth-meds-5-year-cost-2027).
 
 ## 2027 Public Data Briefs (Zenodo DOIs)
