@@ -130,6 +130,15 @@ The same prices answer live, with no key:
 - Hair Transplant (Turkey vs. US vs. UK) & 5-Year Meds TCO Benchmark: [10.5281/zenodo.25146302](https://doi.org/10.5281/zenodo.25146302)
 - HSA/FSA Hair-Loss Eligibility & Clinic Policy Index: [10.5281/zenodo.25146304](https://doi.org/10.5281/zenodo.25146304)
 
+
+## December 2026 / January 2027 Verified Highlights
+
+- **Official MCP Server (`v1.8.0`):** `https://hairlosscompare.com/api/mcp` (`com.hairlosscompare/hair-loss-prices`, 11 read-only tools covering US & UK clinics, FDA 510(k) laser caps, blood panels, HSA/FSA rules, plan refills, deals and transplants; SEP-1649 card at `https://hairlosscompare.com/.well-known/mcp/server-card.json` and repo at [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)).
+- **Top US telehealth clinic comparisons:** [Hims vs Ro](https://hairlosscompare.com/hims-vs-ro), [HealthRX prices](https://hairlosscompare.com/providers/healthrx), [Ro prices](https://hairlosscompare.com/providers/ro), [Happy Head prices](https://hairlosscompare.com/providers/happy-head), [MyDrHank vs Ro](https://hairlosscompare.com/providers/compare/mydrhank-vs-ro), and [all clinic billing & refills side by side](https://hairlosscompare.com/providers/billing).
+- **Women 40+ telehealth comparisons:** [Dermful RegrowRx](https://hairlosscompare.com/providers/dermful) compared directly against [Hers](https://hairlosscompare.com/providers/compare/dermful-vs-hers), [Oana](https://hairlosscompare.com/providers/compare/dermful-vs-oana), [Alloy](https://hairlosscompare.com/providers/compare/dermful-vs-alloy), [Winona](https://hairlosscompare.com/providers/compare/dermful-vs-winona), [Musely](https://hairlosscompare.com/providers/compare/dermful-vs-musely) and [Happy Head](https://hairlosscompare.com/providers/compare/dermful-vs-happy-head) on [online hair-loss providers for women](https://hairlosscompare.com/prices/for-women).
+- **Diagnostic blood tests & 2027 HSA/FSA:** Standalone DHT LC/MS/MS, ferritin, thyroid (TSH, Free T4, Free T3) and hormone panels on [hairlosscompare.com/blood-tests](https://hairlosscompare.com/blood-tests) (including Private MD Labs 15% reader discount code `HAIRLOSS15` across 46 US states) and 2027 IRS HSA/FSA limits ($4,500 self HSA / $3,500 Health FSA) at [hairlosscompare.com/prices/hsa-fsa-2027](https://hairlosscompare.com/prices/hsa-fsa-2027).
+- **UK GPhC clinics & UK blood panels:** [hairlosscompare.com/uk](https://hairlosscompare.com/uk) (including Click Pharmacy UK, Dr Fox, Oxford Online Pharmacy, Manual and Numan in GBP) and [hairlosscompare.com/uk/blood-tests](https://hairlosscompare.com/uk/blood-tests).
+
 ## Licence and citation
 
 CC BY 4.0: reuse it, commercially too, naming HairLossCompare as the source with a link to https://hairlosscompare.com/data.
