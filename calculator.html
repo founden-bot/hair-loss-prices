@@ -136,6 +136,7 @@ a{color:var(--accent)}
   </section>
 
   <footer>
+    <p><a href="./2027-us-hair-loss-price-benchmark.pdf">8-Slide 2027 Benchmark PDF Deck</a> &middot; <a href="https://hairlosscompare.com/compare/hairmax-vs-nutrafol?utm_source=github_pages">HairMax vs Nutrafol</a> &middot; <a href="https://hairlosscompare.com/compare/kiierr-vs-nutrafol?utm_source=github_pages">Kiierr vs Nutrafol</a> &middot; <a href="https://hairlosscompare.com/fda-cleared-laser-caps?utm_source=github_pages">46 FDA 510(k) Laser Caps</a> &middot; <a href="https://hairlosscompare.itch.io/2027-hair-loss-cost-calculator">itch.io Tool</a></p>
     <p>Price information only, not medical advice. Compounded formulas are not FDA-approved. Some links on HairLossCompare.com are from partners; HairLossCompare may earn a commission if you click one.</p>
   </footer>
 </main>
@@ -180,7 +181,7 @@ function render() {
     ? `<strong>${rows.length} verified options</strong> for ${esc(cat.label)} &middot; starting from <strong>${usd(low)}${isOneTime ? " one-time" : "/year"}</strong>${top ? ` &middot; top pick: <strong>${esc(top.providerName)}</strong>` : ""}${!isOneTime && currentAnnual && top && currentAnnual > top.annualUsd ? ` (saves ~${usd(currentAnnual - top.annualUsd)}/yr vs your $${currentMonthly}/mo)` : ""}.`
     : "No providers match this exact filter. Try turning off the HSA/FSA filter.";
 
-  const calcParam = activeCat === "womens-rx" ? "for=women" : activeCat === "finasteride-and-minoxidil" ? "treatment=scalp" : activeCat === "dutasteride" ? "treatment=dutasteride" : activeCat === "oral-minoxidil" ? "treatment=oral-minoxidil" : "treatment=finasteride";
+  const calcParam = activeCat === "womens-rx" ? "for=women" : activeCat === "finasteride-and-minoxidil" ? "treatment=scalp" : activeCat === "dutasteride" ? "treatment=dutasteride" : activeCat === "oral-minoxidil" ? "treatment=oral-minoxidil" : activeCat === "laser-caps" ? "treatment=laser-caps" : activeCat === "blood-tests" ? "treatment=blood-tests" : "treatment=finasteride";
   emailCta.href = `https://hairlosscompare.com/hair-loss-treatment-cost-calculator?${calcParam}&${UTM}#save-comparison`;
 
   resultsEl.innerHTML = rows.map(r => {
