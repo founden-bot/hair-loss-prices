@@ -171,3 +171,9 @@ Updated **26 Dec 2026** — live interactive comparisons and script-free embedda
 ### Canada & Complete 2027 Guide Directory
 - [Online hair-loss clinics in Canada (2027 CAD prices)](https://hairlosscompare.com/canada) — 5 Canadian online clinics compared in CAD, including BirchRx from C$39/mo (C$117/quarter in ON, BC, AB, NS, SK), [Finasteride cost in Canada](https://hairlosscompare.com/canada/finasteride-price), and [Oral minoxidil cost in Canada](https://hairlosscompare.com/canada/minoxidil-price).
 - [Complete hair-loss guides & comparisons directory](https://hairlosscompare.com/guides) — Full 594-link index of every US, UK, and Canadian clinic price table, comparison, blood-test guide, and FDA 510(k) laser-cap record.
+
+## Standalone 2027 Open-Web Price Benchmarks (Updated 26 Dec 2026)
+- [2027 US Cash-Pay Finasteride & Oral Minoxidil Clinic Prices (49 Clinics, 257 Quotes)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-us-finasteride-oral-minoxidil-cash-prices.html) · Live: https://hairlosscompare.com/mens-2027-hair-loss-cost
+- [2027 Women's Hair Shedding, Oral Minoxidil, Spironolactone & Blood-Test Benchmark](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-womens-hair-shedding-oral-minoxidil-spironolactone.html) · Live: https://hairlosscompare.com/womens-hair-shedding
+- [2027 FDA-Cleared Hair-Loss Laser Caps & 510(k) Price Benchmark (46 Devices)](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/benchmarks/2027-fda-cleared-laser-caps-510k-benchmark.html) · Live: https://hairlosscompare.com/fda-cleared-laser-caps
+- Interactive 12-Month Cost Calculator: https://hairlosscompare.com/hair-loss-treatment-cost-calculator
