@@ -167,3 +167,7 @@ Updated **26 Dec 2026** — live interactive comparisons and script-free embedda
 - **Verified Deals & Reader Codes:** [All Deals](https://hairlosscompare.com/prices/deals) (`HAIRLOSSCOMPARE25` $25 off Luxuel Laser Cap 272; `HAIRLOSSCOMPARE10` 10% off Folliq caps; `HLC20` 20% off Ulta Lab Tests; `hairlosscompare50` $50 off Vital Step; `HAIRLOSS15` 15% off Private MD Labs; `HAIRLOSSCOMPARE` 10% off London Health Company UK)
 - **Live Embeddable Price Tables (CC BY 4.0 iframes):** `https://hairlosscompare.com/embed/finasteride`, `https://hairlosscompare.com/embed/uk`, `https://hairlosscompare.com/embed/blood-tests` ([Embed docs](https://hairlosscompare.com/data#embed))
 - **Remote MCP Server (15 tools, v1.9.0, no auth):** `https://hairlosscompare.com/api/mcp` · **Interactive 2027 Web Guide:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/
+
+### Canada & Complete 2027 Guide Directory
+- [Online hair-loss clinics in Canada (2027 CAD prices)](https://hairlosscompare.com/canada) — 5 Canadian online clinics compared in CAD, including BirchRx from C$39/mo (C$117/quarter in ON, BC, AB, NS, SK), [Finasteride cost in Canada](https://hairlosscompare.com/canada/finasteride-price), and [Oral minoxidil cost in Canada](https://hairlosscompare.com/canada/minoxidil-price).
+- [Complete hair-loss guides & comparisons directory](https://hairlosscompare.com/guides) — Full 594-link index of every US, UK, and Canadian clinic price table, comparison, blood-test guide, and FDA 510(k) laser-cap record.
