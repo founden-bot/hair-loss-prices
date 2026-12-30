@@ -1,3 +1,5 @@
+> **Dec 30, 2026 — Jan 1–15 2027 HSA/FSA Reset, Bloodwork & Laser-Cap Update:** Read the interactive [2027 Jan 1–15 HSA/FSA & Bloodwork Guide](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-bloodwork-guide.html) or download the [8-Page Buyer Workbook PDF](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-hair-loss-workbook.pdf). Live verified tools: [2027 HSA/FSA Eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_hsafsa) · [73 Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=readme&utm_campaign=jan2027_labs) · [48 Verified Deals & Codes](https://hairlosscompare.com/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_deals) · [UK](https://hairlosscompare.com/uk?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Canada](https://hairlosscompare.com/canada?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Europe](https://hairlosscompare.com/laser-cap-europe?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl).
+
 ---
 license: cc-by-4.0
 language:
