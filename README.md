@@ -7,6 +7,12 @@
 - **Live Interactive Comparison Pages:** [Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_hair_bloodwork) · [Hims vs Keeps vs Ro](https://hairlosscompare.com/hims-vs-keeps?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_ro_hims_keeps) · [Women's Hair-Loss Bloodwork](https://hairlosscompare.com/blood-tests/women?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_womens_shedding) · [FDA-Cleared Laser Caps](https://hairlosscompare.com/laser-cap-comparison?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_fda_laser_caps)
 
 
+## Introductory Hair-Loss Offer Expiring? Verified Refill Jumps (Dec 30, 2026)
+
+- **Private renewal-price check (zero login, zero email wall):** [Promo-Expired Hair-Loss Refill Costs & Switch Math](https://hairlosscompare.com/hair-loss-promo-expired-refill-cost?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027) · [All 29 Clinics: Billing & Refill Schedule](https://hairlosscompare.com/providers/billing?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027) · [Cancellation Cutoffs](https://hairlosscompare.com/cancel-hair-loss-subscription?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027)
+- **Largest verified Order #1 → Refill jumps:** Happy Head SuperCapsule 3-mo `$49 → $201 (+310%, 3-day cancel notice)` · Ro 3-mo Oral Finasteride `$21 → $60 (+186%)` · Ro 12-mo Oral Minoxidil `$144 → $288 (+100%)` · Keeps 3-mo Chew+ `$100 → $200 (+100%)` · Keeps 3-mo Oral Finasteride `$56 → $80 (+43%)` · Hims/Hers/Strut/Lemonaid `48-hour` cancel cutoff.
+
+
 ---
 license: cc-by-4.0
 language:
