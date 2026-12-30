@@ -1,5 +1,12 @@
 > **Dec 30, 2026 — Jan 1–15 2027 HSA/FSA Reset, Bloodwork & Laser-Cap Update:** Read the interactive [2027 Jan 1–15 HSA/FSA & Bloodwork Guide](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-bloodwork-guide.html) or download the [8-Page Buyer Workbook PDF](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-hair-loss-workbook.pdf). Live verified tools: [2027 HSA/FSA Eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_hsafsa) · [73 Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=readme&utm_campaign=jan2027_labs) · [48 Verified Deals & Codes](https://hairlosscompare.com/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_deals) · [UK](https://hairlosscompare.com/uk?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Canada](https://hairlosscompare.com/canada?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Europe](https://hairlosscompare.com/laser-cap-europe?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl).
 
+## Jan 1, 2027 Video & Visual Price Breakdowns (Dec 30, 2026)
+
+- **Watch all 4 narrated 1080p price-breakdown videos + download the 8-slide clickable PDF:** [Jan 1, 2027 US Cash-Pay Hair-Loss & Bloodwork Video Price Breakdowns](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-visual-price-breakdowns.html)
+- **Permanent Zenodo Multimedia DOI:** [`10.5281/zenodo.25792599`](https://zenodo.org/records/25792599) (4 MP4s + 4 visual charts + PDF, CC BY 4.0)
+- **Live Interactive Comparison Pages:** [Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_hair_bloodwork) · [Hims vs Keeps vs Ro](https://hairlosscompare.com/hims-vs-keeps?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_ro_hims_keeps) · [Women's Hair-Loss Bloodwork](https://hairlosscompare.com/blood-tests/women?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_womens_shedding) · [FDA-Cleared Laser Caps](https://hairlosscompare.com/laser-cap-comparison?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_fda_laser_caps)
+
+
 ---
 license: cc-by-4.0
 language:
