@@ -1,18 +1,3 @@
-> **Dec 30, 2026 — Jan 1–15 2027 HSA/FSA Reset, Bloodwork & Laser-Cap Update:** Read the interactive [2027 Jan 1–15 HSA/FSA & Bloodwork Guide](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-bloodwork-guide.html) or download the [8-Page Buyer Workbook PDF](https://founden-bot.github.io/hair-loss-prices/2027-jan-hsa-fsa-hair-loss-workbook.pdf). Live verified tools: [2027 HSA/FSA Eligibility](https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github&utm_medium=readme&utm_campaign=jan2027_hsafsa) · [73 Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=readme&utm_campaign=jan2027_labs) · [48 Verified Deals & Codes](https://hairlosscompare.com/prices/deals?utm_source=github&utm_medium=readme&utm_campaign=jan2027_deals) · [UK](https://hairlosscompare.com/uk?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Canada](https://hairlosscompare.com/canada?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl) · [Europe](https://hairlosscompare.com/laser-cap-europe?utm_source=github&utm_medium=readme&utm_campaign=jan2027_intl).
-
-## Jan 1, 2027 Video & Visual Price Breakdowns (Dec 30, 2026)
-
-- **Watch all 4 narrated 1080p price-breakdown videos + download the 8-slide clickable PDF:** [Jan 1, 2027 US Cash-Pay Hair-Loss & Bloodwork Video Price Breakdowns](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan1-2027-visual-price-breakdowns.html)
-- **Permanent Zenodo Multimedia DOI:** [`10.5281/zenodo.25792599`](https://zenodo.org/records/25792599) (4 MP4s + 4 visual charts + PDF, CC BY 4.0)
-- **Live Interactive Comparison Pages:** [Hair-Loss Blood Tests](https://hairlosscompare.com/blood-tests?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_hair_bloodwork) · [Hims vs Keeps vs Ro](https://hairlosscompare.com/hims-vs-keeps?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_ro_hims_keeps) · [Women's Hair-Loss Bloodwork](https://hairlosscompare.com/blood-tests/women?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_womens_shedding) · [FDA-Cleared Laser Caps](https://hairlosscompare.com/laser-cap-comparison?utm_source=github&utm_medium=visual_readme&utm_campaign=jan1_2027_fda_laser_caps)
-
-
-## Introductory Hair-Loss Offer Expiring? Verified Refill Jumps (Dec 30, 2026)
-
-- **Private renewal-price check (zero login, zero email wall):** [Promo-Expired Hair-Loss Refill Costs & Switch Math](https://hairlosscompare.com/hair-loss-promo-expired-refill-cost?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027) · [All 29 Clinics: Billing & Refill Schedule](https://hairlosscompare.com/providers/billing?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027) · [Cancellation Cutoffs](https://hairlosscompare.com/cancel-hair-loss-subscription?utm_source=github&utm_medium=readme_renewal&utm_campaign=renewal_expiry_2027)
-- **Largest verified Order #1 → Refill jumps:** Happy Head SuperCapsule 3-mo `$49 → $201 (+310%, 3-day cancel notice)` · Ro 3-mo Oral Finasteride `$21 → $60 (+186%)` · Ro 12-mo Oral Minoxidil `$144 → $288 (+100%)` · Keeps 3-mo Chew+ `$100 → $200 (+100%)` · Keeps 3-mo Oral Finasteride `$56 → $80 (+43%)` · Hims/Hers/Strut/Lemonaid `48-hour` cancel cutoff.
-
-
 ---
 license: cc-by-4.0
 language:
@@ -74,6 +59,10 @@ configs:
   data_files:
   - split: train
     path: hair-loss-devices.csv
+- config_name: deals_price_check_2027
+  data_files:
+  - split: train
+    path: hair-loss-deals-price-check-2027.csv
 ---
 
 # US hair loss treatment prices online
@@ -123,6 +112,7 @@ An empty cell means the provider's page does not state that fact. Nothing is est
 - `2027-annual-costs.csv` compiles verified 2027 12-month cash totals across US online hair-loss prescriptions (finasteride, oral and topical minoxidil, finasteride + minoxidil combos, dutasteride, women's formulas), diagnostic blood tests, and FDA-cleared laser caps, with state coverage rules and HSA/FSA eligibility. Live price board: [hairlosscompare.com/prices](https://hairlosscompare.com/prices).
 - `hair-loss-blood-tests.csv` lists verified cash prices, biomarkers (ferritin, iron + TIBC, thyroid TSH/T4/T3/TPO, zinc, vitamin D, DHT LC/MS/MS, hormones), collection methods, and HSA/FSA acceptance for online blood panels at Ulta Lab Tests (`HLC20` 20% off), Walk-In Lab, Labcorp OnDemand, Private MD Labs (`HAIRLOSS15` 15% off), Vitals Vault, Everlywell, Home Test Box, and myLAB Box.
 - `uk-hair-loss-telehealth-prices-2027.csv` holds GBP cash prices at GPhC- and CQC-regulated UK online clinics and pharmacies, each read on the seller's own page (Hightown Pharmacy, Cured Pharmacy, Courier Pharmacy, Chemist4U, UK Meds, medino, Click Pharmacy, Dr Fox, Oxford Online Pharmacy, Simple Online Pharmacy, The Care Pharmacy, SimplyMeds Online, myChemistPlus, Manual, Voy, Numan, Sons, LloydsPharmacy Online Doctor, Boots Online Doctor, Superdrug Online Doctor) covering generic finasteride 1 mg, off-label oral minoxidil 2.5 mg / 5 mg, off-label dutasteride 0.5 mg, topical combination sprays, 3- and 6-month refills, and the promo codes the sellers' own pages state. Live UK comparison hubs: [hairlosscompare.com/uk](https://hairlosscompare.com/uk), [UK hair-loss blood tests (GBP)](https://hairlosscompare.com/uk/blood-tests), [best laser caps UK](https://hairlosscompare.com/laser-cap-uk), and [female hair loss treatment UK](https://hairlosscompare.com/uk/female-hair-loss).
+- `hair-loss-deals-price-check-2027.csv` holds dated same-seller, same-formulation, same-quantity New Year vs December price checks across US hair-loss prescriptions (Happy Head, Alloy), OTC minoxidil packs (MDhair 5% and 2%), FDA-cleared laser devices (Folliq, Luxuel, iRESTORE Elite, Kiierr, HairMax), live US cart promo-code verifications, and missing-baseline disclosures (Surna Health, Rex MD). Interactive checkout comparator and evidence notes: [hairlosscompare.com/hair-loss-deals-price-check](https://hairlosscompare.com/hair-loss-deals-price-check).
 
 ## Read it live
 
@@ -182,5 +172,3 @@ Live comparisons and script-free embeddable tables maintained by [HairLossCompar
 - **Verified Deals & Reader Codes:** [All Deals](https://hairlosscompare.com/prices/deals) (`HAIRLOSSCOMPARE25` $25 off Luxuel Laser Cap 272; `HAIRLOSSCOMPARE10` 10% off Folliq caps; `HLC20` 20% off Ulta Lab Tests; `hairlosscompare50` $50 off Vital Step; `HAIRLOSS15` 15% off Private MD Labs; `HAIRLOSSCOMPARE` 10% off London Health Company UK)
 - **Live Embeddable Price Tables (CC BY 4.0 iframes):** `https://hairlosscompare.com/embed/finasteride`, `https://hairlosscompare.com/embed/uk`, `https://hairlosscompare.com/embed/blood-tests` ([Embed docs](https://hairlosscompare.com/data#embed))
 - **Remote MCP Server (15 tools, v1.9.0, no auth):** `https://hairlosscompare.com/api/mcp` · **Interactive 2027 Web Guide:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/
-
-- **One-Time Hair-Loss Orders Without Auto-Renew (2027, 24 brands & 40 verified offers):** [Interactive Reference](https://founden-bot.github.io/hair-loss-prices/one-time-hair-loss-order.html) · [CSV](https://founden-bot.github.io/hair-loss-prices/one-time-hair-loss-offers-2027.csv) · [JSON](https://founden-bot.github.io/hair-loss-prices/one-time-hair-loss-offers-2027.json) · [Live Finder on HairLossCompare.com](https://hairlosscompare.com/one-time-hair-loss-order?utm_source=github&utm_medium=readme&utm_campaign=one_time_order_2027)
