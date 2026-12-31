@@ -1,4 +1,11 @@
 ---
+
+## Updated Dec 31, 2026 (Jan 1, 2027 US Cash-Pay Benchmark)
+- Added [`oral-vs-topical-2027-cash-prices.csv`](oral-vs-topical-2027-cash-prices.csv) (202 verified Year-1 & Year-2 US cash-pay options across oral vs topical finasteride, minoxidil, 2-in-1 combos, dutasteride, and women's plans: Ro from $192/yr oral finasteride & $144 Y1 / $288 Y2 oral minoxidil, Strut Health from $196/yr, Happy Head from $202/yr, Hims from $264/yr, Maximus oral dutasteride $419.88/yr).
+- Refreshed [`hair-loss-blood-tests.csv`](hair-loss-blood-tests.csv) (73 US hair-loss panels including Ulta Lab Tests $98–$206 self-ordered draws at 2,100+ draw centers, Everlywell, and Walk-In Lab), [`hair-loss-prices.csv`](hair-loss-prices.csv) (303 offers), and [`hair-loss-plan-costs.csv`](hair-loss-plan-costs.csv) (188 plans).
+- Interactive hub: https://hairlosscompare.com/oral-vs-topical-hair-loss-treatment?utm_source=github&utm_medium=readme&utm_campaign=jan1_2027_cash_pay
+- Keyless MCP Server (`v1.11.0`, 16 tools including `compare_oral_vs_topical_2027`): `https://hairlosscompare.com/api/mcp` (assistant-specific routes: `/api/mcp/claude`, `/api/mcp/perplexity`, `/api/mcp/grok`, `/api/mcp/cursor`).
+
 license: cc-by-4.0
 language:
 - en
