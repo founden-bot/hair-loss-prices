@@ -43,6 +43,10 @@ configs:
   data_files:
   - split: train
     path: hair-loss-plan-costs.csv
+- config_name: oral_vs_topical_2027
+  data_files:
+  - split: train
+    path: oral-vs-topical-2027-cash-prices.csv
 - config_name: annual_costs_2027
   data_files:
   - split: train
@@ -70,6 +74,17 @@ configs:
 What US online clinics, pharmacies and stores charge for hair-loss treatment, one row per price: finasteride, minoxidil (topical and oral), finasteride and minoxidil formulas, dutasteride and spironolactone, at Hims, Keeps, Ro, Hers, Happy Head, Strut Health, Maximus, Lemonaid, Oak, RedBox Rx, Mark Cuban Cost Plus Drugs and others.
 
 Every row is the provider's own price in its own words, read on the provider's own page (`source_url`) on the day in `checked_on`, by [HairLossCompare](https://hairlosscompare.com), a US price comparison site for hair-loss treatment. This file is a dated snapshot. The current file is always at [hairlosscompare.com/data](https://hairlosscompare.com/data), where it is rebuilt from the same records as every price on the site.
+
+## US cash prices for January 2027
+
+- [Ro finasteride](https://hairlosscompare.com/ro-finasteride-review?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=finasteride). About $21 for the first three months, then $60 every three months. That comes to about $201 in year one or $192 if you prepay for a year.
+- [Ro oral minoxidil](https://hairlosscompare.com/ro-oral-minoxidil-review?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=oral_minoxidil). The annual plan is about $144 for the first year and $288 at renewal. [Compare women’s plans](https://hairlosscompare.com/prices/for-women?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=women), including Wisp at $36 every three months.
+- [Oral dutasteride](https://hairlosscompare.com/cheapest/dutasteride?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=dutasteride). Maximus lists $34.99 a month on a three-month plan. Strut Health lists $39 for a 30-day supply.
+- [Ferritin testing](https://hairlosscompare.com/blood-tests/ferritin-iron?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=ferritin). A single Ulta Lab Tests order costs $35.90 including collection, or $31.31 with HLC20 if accepted. [Compare panels](https://hairlosscompare.com/blood-tests/hair-loss-panel?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=panels) separately from medication.
+
+Ro estimates come from its monthly rates and the supply bought each time. The checkout schedule can change the charge. Each file gives the date each price was checked. Prescriptions require clinician approval. Ulta is unavailable in NY, NJ, RI and WY.
+
+Some of the links are from our partners. We might earn a commission if you click one.
 
 ## What a row holds
 
@@ -121,7 +136,7 @@ The same prices answer live, with no key:
 - Live price comparison board & AI search: [hairlosscompare.com](https://hairlosscompare.com)
 - Full LLM benchmark reference (`/llms-full.txt`): [hairlosscompare.com/llms-full.txt](https://hairlosscompare.com/llms-full.txt)
 - Interactive live price browser (Hugging Face Space): [huggingface.co/spaces/hairlosscompare/us-hair-loss-prices](https://huggingface.co/spaces/hairlosscompare/us-hair-loss-prices)
-- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), 15 tools including `calculate_hair_loss_treatment_cost`, `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `compare_mens_2027_annual_costs`, `find_womens_hair_shedding_options`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_devices`, `find_uk_hair_loss_prices`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`, and `find_hair_loss_and_ed_pills`.
+- MCP server for AI assistants: `https://hairlosscompare.com/api/mcp` (streamable HTTP, discovery at `https://hairlosscompare.com/.well-known/mcp/server-card.json`), tools including `calculate_hair_loss_treatment_cost`, `find_hair_loss_prices`, `find_provider_hair_loss_prices`, `list_hair_loss_medications`, `compare_hair_loss_providers`, `find_hair_loss_plan_costs`, `compare_mens_2027_annual_costs`, `find_womens_hair_shedding_options`, `find_hair_transplant_prices`, `find_hair_loss_blood_tests`, `find_hair_loss_devices`, `find_uk_hair_loss_prices`, `find_hair_loss_deals`, `find_hsa_fsa_hair_loss`, and `find_hair_loss_and_ed_pills`.
 - Web API: `https://hairlosscompare.com/api/v1/treatment-cost?treatment=finasteride` (or `?who=women`), `https://hairlosscompare.com/api/v1/prices?medication=finasteride`, `https://hairlosscompare.com/api/v1/mens-2027-annual-costs?regimen=all`, `https://hairlosscompare.com/api/v1/womens-shedding?trigger=all`, and `https://hairlosscompare.com/api/v1/devices`, described at `https://hairlosscompare.com/openapi.json`.
 - **Interactive Hair-Loss Treatment Cost Calculator (Men & Women):** [hairlosscompare.com/hair-loss-treatment-cost-calculator](https://hairlosscompare.com/hair-loss-treatment-cost-calculator): calculates what every listed US online clinic charges today (first order), at each refill, over the first 3 months, and over 12 months (360 days for 25-day bottles) across finasteride, oral minoxidil, topical finasteride + minoxidil sprays, two-in-one pills, dutasteride, and women's minoxidil/spironolactone/serum plans, plus online dermatologist/doctor visits (Sesame, DrHouse, PlushCare). Live JSON API: `https://hairlosscompare.com/api/v1/treatment-cost`; MCP tool: `calculate_hair_loss_treatment_cost`.
 - **Ro reviews and switching medicines:** [Ro finasteride review](https://hairlosscompare.com/ro-finasteride-review), [Ro oral minoxidil review](https://hairlosscompare.com/ro-oral-minoxidil-review), [Ro hair loss products](https://hairlosscompare.com/ro-hair-loss-products) and [switching from finasteride to dutasteride](https://hairlosscompare.com/switching-from-finasteride-to-dutasteride) (the 2014 study by Jung and others, and what FDA's labels say on half-life, PSA tests and blood donation).
@@ -143,7 +158,7 @@ The same prices answer live, with no key:
 
 ## Where to start
 
-- **Official MCP Server (`v1.9.0`):** `https://hairlosscompare.com/api/mcp` (`com.hairlosscompare/hair-loss-prices`, 15 read-only tools covering the 12-month hair-loss treatment cost calculator, US & UK clinics, 2027 US men's 12-month renewal switching math, women's hair shedding options, dual hair-loss and ED pills, laser and LED devices with their FDA 510(k) records, blood panels, HSA/FSA rules, plan refills, verified reader promo codes and transplants; SEP-1649 card at `https://hairlosscompare.com/.well-known/mcp/server-card.json` and repo at [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)).
+- **Official MCP Server:** `https://hairlosscompare.com/api/mcp` (`com.hairlosscompare/hair-loss-prices`, read-only tools covering the 12-month hair-loss treatment cost calculator, US & UK clinics, 2027 US men's 12-month renewal switching math, women's hair shedding options, dual hair-loss and ED pills, laser and LED devices with their FDA 510(k) records, blood panels, HSA/FSA rules, plan refills, verified reader promo codes and transplants; SEP-1649 card at `https://hairlosscompare.com/.well-known/mcp/server-card.json` and repo at [founden-bot/hairlosscompare-mcp](https://github.com/founden-bot/hairlosscompare-mcp)).
 - **Top US telehealth clinic comparisons:** [Hims vs Ro](https://hairlosscompare.com/hims-vs-ro), [HealthRX prices](https://hairlosscompare.com/providers/healthrx), [Ro prices](https://hairlosscompare.com/providers/ro), [Happy Head prices](https://hairlosscompare.com/providers/happy-head), [MyDrHank vs Ro](https://hairlosscompare.com/providers/compare/mydrhank-vs-ro), and [all clinic billing & refills side by side](https://hairlosscompare.com/providers/billing).
 - **Clinics that treat women:** [every online clinic that sells women hair-loss treatment](https://hairlosscompare.com/prices/for-women), with each one's own price.
 - **Diagnostic blood tests & 2027 HSA/FSA:** Standalone DHT LC/MS/MS, ferritin, thyroid (TSH, Free T4, Free T3) and hormone panels on [hairlosscompare.com/blood-tests](https://hairlosscompare.com/blood-tests) (including Private MD Labs 15% reader discount code `HAIRLOSS15` across 46 US states) and 2027 IRS HSA/FSA limits ($4,500 self HSA / $3,500 Health FSA) at [hairlosscompare.com/prices/hsa-fsa-2027](https://hairlosscompare.com/prices/hsa-fsa-2027).
@@ -171,4 +186,4 @@ Live comparisons and script-free embeddable tables maintained by [HairLossCompar
 - **UK GPhC Clinics & Blood Tests (GBP):** [All UK Clinics](https://hairlosscompare.com/uk) (Dr Fox, Oxford Online Pharmacy, Manual, Numan, Sons, Boots, Lloyds, Click Pharmacy UK) · [UK Blood Tests](https://hairlosscompare.com/uk/blood-tests) (`HAIRLOSSCOMPARE` for 10% off London Health Company) · [UK Laser Caps](https://hairlosscompare.com/laser-cap-uk)
 - **Verified Deals & Reader Codes:** [All Deals](https://hairlosscompare.com/prices/deals) (`HAIRLOSSCOMPARE25` $25 off Luxuel Laser Cap 272; `HAIRLOSSCOMPARE10` 10% off Folliq caps; `HLC20` 20% off Ulta Lab Tests; `hairlosscompare50` $50 off Vital Step; `HAIRLOSS15` 15% off Private MD Labs; `HAIRLOSSCOMPARE` 10% off London Health Company UK)
 - **Live Embeddable Price Tables (CC BY 4.0 iframes):** `https://hairlosscompare.com/embed/finasteride`, `https://hairlosscompare.com/embed/uk`, `https://hairlosscompare.com/embed/blood-tests` ([Embed docs](https://hairlosscompare.com/data#embed))
-- **Remote MCP Server (15 tools, v1.9.0, no auth):** `https://hairlosscompare.com/api/mcp` · **Interactive 2027 Web Guide:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/
+- **Remote MCP Server (no auth):** `https://hairlosscompare.com/api/mcp` · **Interactive 2027 Web Guide:** https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/
