@@ -67,6 +67,10 @@ configs:
   data_files:
   - split: train
     path: hair-loss-deals-price-check-2027.csv
+- config_name: dermatologist_costs_2027
+  data_files:
+  - split: train
+    path: dermatologist-hair-loss-costs.csv
 ---
 
 # US hair loss treatment prices online
@@ -81,6 +85,7 @@ Every row is the provider's own price in its own words, read on the provider's o
 - [Ro oral minoxidil](https://hairlosscompare.com/ro-oral-minoxidil-review?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=oral_minoxidil). The annual plan is about $144 for the first year and $288 at renewal. [Compare women’s plans](https://hairlosscompare.com/prices/for-women?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=women), including Wisp at $36 every three months.
 - [Oral dutasteride](https://hairlosscompare.com/cheapest/dutasteride?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=dutasteride). Maximus lists $34.99 a month on a three-month plan. Strut Health lists $39 for a 30-day supply.
 - [Ferritin testing](https://hairlosscompare.com/blood-tests/ferritin-iron?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=ferritin). A single Ulta Lab Tests order costs $35.90 including collection, or $31.31 with HLC20 if accepted. [Compare panels](https://hairlosscompare.com/blood-tests/hair-loss-panel?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=panels) separately from medication.
+- [Dermatologist visits without insurance](https://hairlosscompare.com/dermatologist-cost-for-hair-loss?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=dermatologist). Across 18 US dermatology practices that print self-pay rates (`dermatologist-hair-loss-costs.csv`), a first visit is $95 to $400 ($200 median), follow-ups are $65 to $300 ($150 median), and skin biopsies are $120 to $175 plus $100 to $200 pathology. Online dermatologist visits start at $59, and [2027 HSA & FSA limits](https://hairlosscompare.com/prices/hsa-fsa-2027?utm_source=github&utm_medium=referral&utm_campaign=jan1_2027_cash_pay&utm_content=hsa_fsa_2027) are $4,500 self / $9,000 family HSA and $3,500 Health FSA.
 
 Ro estimates come from its monthly rates and the supply bought each time. The checkout schedule can change the charge. Each file gives the date each price was checked. Prescriptions require clinician approval. Ulta is unavailable in NY, NJ, RI and WY.
 
@@ -132,6 +137,7 @@ If you help someone budget for a prescription they have chosen, [open the US wor
 - `hair-loss-blood-tests.csv` lists verified cash prices, biomarkers (ferritin, iron + TIBC, thyroid TSH/T4/T3/TPO, zinc, vitamin D, DHT LC/MS/MS, hormones), collection methods, and HSA/FSA acceptance for online blood panels at Ulta Lab Tests (`HLC20` 20% off), Walk-In Lab, Labcorp OnDemand, Private MD Labs (`HAIRLOSS15` 15% off), Vitals Vault, Everlywell, Home Test Box, and myLAB Box.
 - `uk-hair-loss-telehealth-prices-2027.csv` holds GBP cash prices at GPhC- and CQC-regulated UK online clinics and pharmacies, each read on the seller's own page (Hightown Pharmacy, Cured Pharmacy, Courier Pharmacy, Chemist4U, UK Meds, medino, Click Pharmacy, Dr Fox, Oxford Online Pharmacy, Simple Online Pharmacy, The Care Pharmacy, SimplyMeds Online, myChemistPlus, Manual, Voy, Numan, Sons, LloydsPharmacy Online Doctor, Boots Online Doctor, Superdrug Online Doctor) covering generic finasteride 1 mg, off-label oral minoxidil 2.5 mg / 5 mg, off-label dutasteride 0.5 mg, topical combination sprays, 3- and 6-month refills, and the promo codes the sellers' own pages state. Live UK comparison hubs: [hairlosscompare.com/uk](https://hairlosscompare.com/uk), [UK hair-loss blood tests (GBP)](https://hairlosscompare.com/uk/blood-tests), [best laser caps UK](https://hairlosscompare.com/laser-cap-uk), and [female hair loss treatment UK](https://hairlosscompare.com/uk/female-hair-loss).
 - `hair-loss-deals-price-check-2027.csv` holds dated same-seller, same-formulation, same-quantity New Year vs December price checks across US hair-loss prescriptions (Happy Head, Alloy), OTC minoxidil packs (MDhair 5% and 2%), FDA-cleared laser devices (Folliq, Luxuel, iRESTORE Elite, Kiierr, HairMax), live US cart promo-code verifications, and missing-baseline disclosures (Surna Health, Rex MD). Interactive checkout comparator and evidence notes: [hairlosscompare.com/hair-loss-deals-price-check](https://hairlosscompare.com/hair-loss-deals-price-check).
+- `dermatologist-hair-loss-costs.csv` holds published self-pay dermatologist visit, follow-up, skin biopsy, and pathology fees read across 18 US practices in 12 states ($95 to $400 new-patient visit, $200 median), each quoted verbatim with source URL and read date (`2027-01-01`). Side-by-side first-year out-of-pocket totals (in-person dermatologist + pharmacy vs online dermatologist + pharmacy vs all-in online clinic + blood tests) and 2027 deductible-reset rules: [hairlosscompare.com/dermatologist-cost-for-hair-loss](https://hairlosscompare.com/dermatologist-cost-for-hair-loss).
 
 ## Read it live
 
