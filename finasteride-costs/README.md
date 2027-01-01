@@ -10,6 +10,11 @@ A US cost counselor can compare a pharmacy quote with two online clinics for som
 2. Compare the year-one totals. A figure in parentheses shows how much less that clinic costs than the quote. Compare the payments due today separately. Use the sheet only for identical refill charges.
 3. [Print or share a blank one-page handout](https://founden-bot.github.io/hair-loss-prices/finasteride-costs/visit-card.pdf). The buyer can scan the code on a personal phone or tap the link in the PDF. It opens the plans directly. It carries no contact details or amounts from the worksheet.
 
+## Check a particular supply
+
+* Happy Head   [6 months](https://hairlosscompare.com/providers/billing?compare=6m12&utm_source=costreply&utm_medium=snippet&utm_campaign=us_payment_choices#every-plan:~:text=Oral%20Finasteride%201%20mg%3A%206%2Dmonth%20subscription%2C%20every%206%20months)  ·  [12 months](https://hairlosscompare.com/providers/billing?compare=6m12&utm_source=costreply&utm_medium=snippet&utm_campaign=us_payment_choices#every-plan:~:text=Oral%20Finasteride%201%20mg%3A%2012%2Dmonth%20subscription%2C%20every%2012%20months)
+* HealthRX   [6 months](https://hairlosscompare.com/providers/billing?compare=6m12&utm_source=costreply&utm_medium=snippet&utm_campaign=us_payment_choices#every-plan:~:text=Finasteride%201%20mg%20%28generic%20Propecia%29%3A%206%2Dmonth%20subscription%2C%20every%206%20months)  ·  [12 months](https://hairlosscompare.com/providers/billing?compare=6m12&utm_source=costreply&utm_medium=snippet&utm_campaign=us_payment_choices#every-plan:~:text=Finasteride%201%20mg%20%28generic%20Propecia%29%3A%2012%2Dmonth%20subscription%2C%20every%2012%20months)
+
 ## In a message
 
 Copy a reply below or [download the three shortcuts for Raycast and Espanso](https://founden-bot.github.io/hair-loss-prices/finasteride-costs/cost-replies.zip). In Raycast use **Import Snippets** with `raycast.json`. In Espanso place `finasteride-costs.yml` in your `match` folder. Choose one tool and check the shortcuts for conflicts. Each inserts plain text for review. Nothing is sent automatically.
