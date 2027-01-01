@@ -1,0 +1,48 @@
+[
+  {
+    "clinic": "Happy Head",
+    "product": "finasteride 1 mg tablets",
+    "source": "https://www.happyhead.com/products/oral-solution-finasteride",
+    "checked": "2027-01-01",
+    "currency": "USD",
+    "subscriptions": [
+      {
+        "id": "happy-head-oral-finasteride-1-mg-6-month-subscription",
+        "months": 6,
+        "first": 108,
+        "refill": 108,
+        "year_one": 216
+      },
+      {
+        "id": "happy-head-oral-finasteride-1-mg-12-month-subscription",
+        "months": 12,
+        "first": 202,
+        "refill": 202,
+        "year_one": 202
+      }
+    ]
+  },
+  {
+    "clinic": "HealthRX",
+    "product": "finasteride 1 mg tablets",
+    "source": "https://healthrx.com/products/finasteride-1mg",
+    "checked": "2027-01-01",
+    "currency": "USD",
+    "subscriptions": [
+      {
+        "id": "healthrx-finasteride-1-mg-generic-propecia-6-month-subscription",
+        "months": 6,
+        "first": 121,
+        "refill": 121,
+        "year_one": 242
+      },
+      {
+        "id": "healthrx-finasteride-1-mg-generic-propecia-12-month-subscription",
+        "months": 12,
+        "first": 216,
+        "refill": 216,
+        "year_one": 216
+      }
+    ]
+  }
+]
