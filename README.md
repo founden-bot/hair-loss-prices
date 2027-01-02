@@ -1,4 +1,12 @@
 ---
+
+## Jan 2, 2027 US Refill-Shock & Clinic Switcher Benchmark (`v2027.01.02`)
+
+- **Interactive Clinic Switcher (127 verified plans, 21 US clinics, 110 non-lock-in):** [hairlosscompare.com/switch-or-upgrade-hair-loss-plan](https://hairlosscompare.com/switch-or-upgrade-hair-loss-plan?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx_refill_offsite)
+- **Standalone Interactive Calculator (GitHub Pages):** [jan2-2027-us-rx-refill-switcher.html](https://founden-bot.github.io/2027-hair-loss-annual-cost-benchmark/jan2-2027-us-rx-refill-switcher.html) · **Hugging Face Space:** [jan2-2027-us-rx-refill-switcher.html](https://hairlosscompare-us-hair-loss-prices.static.hf.space/jan2-2027-us-rx-refill-switcher.html)
+- **Verified Jan 2 Benchmarks:** Oral Finasteride 1 mg from $16.00/mo (Ro $192/yr; Strut Health $49/90d flat, no lock-in; Hims $264/yr or $78/3mo; Ro 3-mo jumps $21 → $60/3mo) · Oral Minoxidil from $12.00/mo (Wisp women $36/3mo; Happy Head $202/yr; Ro doubles $144 → $288/yr on renewal) · Dutasteride from $45.00/mo (DoctorAdam $135/3mo; RxSpan MD $59/mo; Happy Head jumps $49 → $201/3mo = 4.1×).
+- **Direct Pages:** [Finasteride Prices](https://hairlosscompare.com/prices/finasteride?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx_refill_offsite) · [Minoxidil Prices](https://hairlosscompare.com/prices/minoxidil?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx_refill_offsite) · [Dutasteride Prices](https://hairlosscompare.com/prices/dutasteride?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx_refill_offsite) · [Billing Terms](https://hairlosscompare.com/providers/billing?utm_source=github&utm_medium=readme&utm_campaign=jan2027_rx_refill_offsite) · [Release v2027.01.02](https://github.com/founden-bot/hair-loss-prices/releases/tag/v2027.01.02)
+
 license: cc-by-4.0
 language:
 - en
