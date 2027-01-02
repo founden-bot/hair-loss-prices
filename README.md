@@ -84,6 +84,7 @@ configs:
 # US hair loss treatment prices online
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/hair-loss-prices/blob/main/2027-us-finasteride-minoxidil-dutasteride-cash-pay-calculator.ipynb) **Interactive 2027 US Finasteride, Oral Minoxidil & Dutasteride Cash-Pay Calculator** (pulls live CSV pricing & 12-month first-charge vs. refill totals).
+- **2027 US Oral Minoxidil, Dutasteride & 2-in-1 Combo Cash-Pay Benchmark (HTML + FAQPage JSON-LD):** [founden-bot.github.io/hair-loss-prices/2027-us-oral-minoxidil-dutasteride-prices.html](https://founden-bot.github.io/hair-loss-prices/2027-us-oral-minoxidil-dutasteride-prices.html) · [Zenodo Archival PDF + 288-Row CSV (DOI 10.5281/zenodo.25901695)](https://doi.org/10.5281/zenodo.25901695)
 
 What US online clinics, pharmacies and stores charge for hair-loss treatment, one row per price: finasteride, minoxidil (topical and oral), finasteride and minoxidil formulas, dutasteride and spironolactone, at Hims, Keeps, Ro, Hers, Happy Head, Strut Health, Maximus, Lemonaid, Oak, RedBox Rx, Mark Cuban Cost Plus Drugs and others.
 
